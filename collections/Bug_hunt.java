@@ -26,6 +26,8 @@ public class Bug_hunt {
         }
 
         System.out.println(numbers);
+        //or
+        numbers.removeIf(num -> num > 20);
     }
     
 }
