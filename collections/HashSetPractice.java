@@ -18,6 +18,7 @@ public class HashSetPractice {
         names.remove("Ananya");
 
         System.out.println(names);
+        
     }
 }
 
