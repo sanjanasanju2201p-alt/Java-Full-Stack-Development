@@ -18,6 +18,21 @@ public class HashSetPractice {
         names.remove("Ananya");
 
         System.out.println(names);
+        // day 3 practice
+        List<String> name = Arrays.asList(
+    "Rahul", "Sanjana", "Rahul", "Aman", "Sanjana", "Priya"
+
+);
+HashSet<String> set = new HashSet<>();
+set.addAll(name);
+System.out.println(set);
+// LinkedHashset
+LinkedHashSet<String> a=new LinkedHashSet<>();
+a.addAll(name);
+System.out.println(a);
+
+
+
         
     }
 }
